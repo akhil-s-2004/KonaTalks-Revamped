@@ -1,10 +1,12 @@
 import React from 'react'
+import { BrowserRouter as Router} from 'react-router'
+import AppRoutes from './AppRoutes'
 
 const AppRouter = () => {
   return (
-    <div>
-      
-    </div>
+    <Router>
+      <AppRoutes />
+    </Router>
   )
 }
 
